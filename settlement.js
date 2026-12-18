@@ -1,7 +1,7 @@
 // =====================================================
 // VeloPay Merchant Settlement Configuration
 // =====================================================
-const MERCHANT_NAME = "[UPDATE YOUR NAME HERE]";
+const MERCHANT_NAME = "[Augustine Ikechukwu Okeke]";
 const SETTLEMENT_FEE_PERCENT = 1.5; // Task: update this on a feature branch!
 const RELEASE_VERSION = "v1.0.0";
 
