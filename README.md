@@ -3,7 +3,7 @@
 Starter codebase for **10Alytics DevOps Module 2, Week 5 Assignment**.
 
 ## Engineer Details
-- **Owner:** [Replace with your full name]
+- **Owner:** [Augustine Ikechukwu Okeke]
 - **Cohort:** 10Alytics DevOps Engineering
 - **Status:** Initial Starter Version (v1.0.0)
 
